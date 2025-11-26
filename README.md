@@ -20,3 +20,23 @@ This project extracts interview protocol questions from .docx files and automati
 - Add logging
 - Improve matching accuracy
 - Create example data for demonstration
+
+## Data
+
+This repository includes **synthetic example files** to demonstrate the pipeline:
+
+- `data/sample_protocol.docx`  
+  A short sample interview protocol with five scripted questions.
+
+- `data/sample_transcript.docx`  
+  A mock interview transcript showing an interviewer asking protocol-like questions and a participant responding in natural language.
+
+These files are **not** real research data. They are small, fabricated examples intended to illustrate the pipeline's expected input format.
+
+### Full Research Dataset
+
+The full set of interview protocols and transcripts used in the original research are hosted on OSF:
+
+- OSF project: (https://osf.io/hymus/overview)
+
+Because the OSF files may contain sensitive or identifiable information, they are not stored directly in this GitHub repository. Instead, users can refer to the OSF project for appropriate access and use the example files here as a template for formatting.
